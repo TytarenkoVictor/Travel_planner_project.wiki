@@ -1,4 +1,8 @@
 ----
+=== Аналіз отриманих результатів ===
+----
+
+----
 Посилання на pythonanywhere: TytarenkoViktor.pythonanywhere.com
 ----
 Висновки до курсової роботи
