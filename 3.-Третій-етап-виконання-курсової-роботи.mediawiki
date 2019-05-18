@@ -49,6 +49,5 @@
 *ThingsToVisit
 Даний клас використовується для парсингу сайту wikitravel. Також визначаються найпопулярніші місця, активності тощо.
 *TravelPlan
-[[https://upload.wikimedia.org/wikipedia/commons/d/da/Diagram1_travel_planner.png]]
 Даний клас використовується для формування фінального маршруту та візуалізації.
-[[File:Diagram1 travel planner.png|thumb|UML class diagrams]]
+[[https://upload.wikimedia.org/wikipedia/commons/d/da/Diagram1_travel_planner.png]]
