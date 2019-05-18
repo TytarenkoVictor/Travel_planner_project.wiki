@@ -34,6 +34,7 @@
 *add() додає елемент в хвіст черги.
 *pop() повертає елемент, який знаходиться в голові та видаляє його.
 *clear() видаляє всі елементи черги.
+[[https://upload.wikimedia.org/wikipedia/commons/5/5c/Diagrams_of_travel_planner.png]]
 ----
 === Структури даних, необхідні для вирішення завдань дослідження ===
 ----
@@ -48,4 +49,6 @@
 *ThingsToVisit
 Даний клас використовується для парсингу сайту wikitravel. Також визначаються найпопулярніші місця, активності тощо.
 *TravelPlan
+[[https://upload.wikimedia.org/wikipedia/commons/d/da/Diagram1_travel_planner.png]]
 Даний клас використовується для формування фінального маршруту та візуалізації.
+[[File:Diagram1 travel planner.png|thumb|UML class diagrams]]
